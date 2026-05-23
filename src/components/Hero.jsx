@@ -1,5 +1,3 @@
-import React from "react";
-
 import { logo } from "../assets";
 
 const Hero = () => {
@@ -11,7 +9,7 @@ const Hero = () => {
         <button
           type='button'
           onClick={() =>
-            window.open("https://github.com/safwan2424", "_blank")
+            window.open("https://github.com/Akshatrajsrivastava", "_blank")
           }
           className='black_btn'
         >
